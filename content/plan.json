@@ -113,7 +113,8 @@
    "/obligation-ombriere-parking",
    "/financement-ombriere-solaire"
   ],
-  "statut": "à faire"
+  "statut": "publié",
+  "date": "2026-11-23"
  },
  {
   "slug": "autorisation-urbanisme-ombriere-parking",
