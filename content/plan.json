@@ -126,7 +126,8 @@
    "/obligation-ombriere-parking",
    "/ombriere-solaire-collectivite"
   ],
-  "statut": "à faire"
+  "statut": "publié",
+  "date": "2026-11-30"
  },
  {
   "slug": "ombriere-parking-supermarche-loi-aper",
