@@ -758,24 +758,21 @@ def T(s):
 def page_legal():
     ml = f'''<article class="content legal">
 <h1>Mentions légales</h1>
-<p class="updated">Dernière mise à jour : {T('date')}</p>
+<p class="updated">Dernière mise à jour : 2 décembre 2026</p>
 <h2>Éditeur du site</h2>
 <p>Le site <strong>ombriere-solaire-parking.fr</strong> est édité par :</p>
 <ul>
-<li>Nom ou raison sociale : {T('nom et prénom, ou raison sociale')}</li>
-<li>Forme juridique : {T('micro-entreprise, EI, SASU, SAS…')} — capital social : {T('montant, si société')}</li>
-<li>Adresse du siège : {T('adresse postale complète')}</li>
-<li>SIRET : {T('numéro SIRET')}</li>
-<li>RCS : {T('ville et numéro RCS, si inscrit')}</li>
-<li>N° de TVA intracommunautaire : {T('numéro, ou « non assujetti »')}</li>
+<li>Nom : M. Vrahides</li>
+<li>Forme juridique : entreprise individuelle (micro-entreprise)</li>
+<li>Adresse : Vienne (38200)</li>
+<li>TVA : TVA non applicable, article 293 B du CGI</li>
 <li>Téléphone : <a href="tel:0647326572">06 47 32 65 72</a></li>
-<li>E-mail : {T('adresse e-mail de contact')}</li>
-<li>Directeur de la publication : {T('nom et prénom')}</li>
+<li>Directeur de la publication : M. Vrahides</li>
 </ul>
 <h2>Hébergeur</h2>
 <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — <a href="https://vercel.com" rel="nofollow noopener">vercel.com</a></p>
 <h2>Nature du service</h2>
-<p>Ombrière Solaire Parking est un service d'information et de mise en relation entre les propriétaires et gestionnaires de parcs de stationnement ayant un projet d'ombrières photovoltaïques et des installateurs partenaires. Les demandes envoyées via les formulaires du site sont transmises à un installateur partenaire, qui réalise l'étude et, le cas échéant, l'installation sous sa propre responsabilité. {T('vérifier que cette description correspond à votre activité')}</p>
+<p>Ombrière Solaire Parking est un service d'information et de mise en relation entre les propriétaires et gestionnaires de parcs de stationnement ayant un projet d'ombrières photovoltaïques et des installateurs partenaires. Les demandes envoyées via les formulaires du site sont transmises à un installateur partenaire, qui réalise l'étude et, le cas échéant, l'installation sous sa propre responsabilité.</p>
 <h2>Propriété intellectuelle</h2>
 <p>L'ensemble des contenus du site (textes, illustrations, logo, structure) est la propriété de l'éditeur, sauf mention contraire. Toute reproduction ou représentation, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
 <h2>Responsabilité</h2>
@@ -787,9 +784,9 @@ def page_legal():
     write('/mentions-legales', 'Mentions légales | Ombrière Solaire Parking', "Mentions légales du site Ombrière Solaire Parking : éditeur, hébergeur, nature du service de mise en relation.", ml, crumb='Mentions légales')
     pc = f'''<article class="content legal">
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : {T('date')}</p>
+<p class="updated">Dernière mise à jour : 2 décembre 2026</p>
 <h2>Responsable du traitement</h2>
-<p>{T('nom ou raison sociale')}, {T('adresse')}, SIRET {T('numéro')}. Contact pour toute question relative à vos données : {T('adresse e-mail')}.</p>
+<p>M. Vrahides, entrepreneur individuel (micro-entreprise), Vienne (38200). Pour toute question relative à vos données, contactez-nous par téléphone au 06 47 32 65 72.</p>
 <h2>Données collectées</h2>
 <p>Lorsque vous remplissez un formulaire, nous collectons : votre nom et votre fonction, le nom de votre société ou organisme, votre numéro de téléphone, votre adresse e-mail, le code postal du parking, le type de site et sa surface approximative. Nous enregistrons aussi la page depuis laquelle la demande est envoyée et la provenance de votre visite (moteur de recherche, lien, campagne), afin de mesurer l'efficacité du site.</p>
 <h2>Finalités et bases légales</h2>
@@ -801,7 +798,7 @@ def page_legal():
 </table>
 <h2>Destinataires</h2>
 <ul>
-<li><strong>Installateurs partenaires</strong> : votre demande est transmise à un installateur intervenant dans votre région, uniquement pour l'étude de votre projet. {T('liste des partenaires, ou catégories de partenaires')}</li>
+<li><strong>Installateurs partenaires</strong> : votre demande est transmise à un installateur intervenant dans votre région, uniquement pour l'étude de votre projet.</li>
 <li><strong>Prestataires techniques</strong> : Vercel (hébergement), Web3Forms (acheminement des formulaires), Google (polices de caractères) et, si la mesure d'audience est activée et acceptée, Google Analytics et Microsoft Clarity.</li>
 </ul>
 <h2>Transferts hors de l'Union européenne</h2>
@@ -809,7 +806,7 @@ def page_legal():
 <h2>Durée de conservation</h2>
 <p>Les données de votre demande sont conservées pendant 3 ans à compter de notre dernier échange, puis supprimées.</p>
 <h2>Vos droits</h2>
-<p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Pour les exercer, écrivez à {T('adresse e-mail')}. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="nofollow noopener">www.cnil.fr</a>).</p>
+<p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Pour les exercer, contactez-nous par téléphone au 06 47 32 65 72. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="nofollow noopener">www.cnil.fr</a>).</p>
 <h2 id="cookies">Cookies</h2>
 <p>Le site ne dépose aucun cookie de mesure d'audience sans votre accord. Si un outil de mesure est activé, un bandeau vous permet de l'accepter ou de le refuser, et vous pouvez modifier votre choix à tout moment via le lien « Gérer les cookies » en bas de page.</p>
 </article>
