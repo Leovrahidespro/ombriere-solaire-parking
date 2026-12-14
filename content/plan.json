@@ -152,7 +152,8 @@
    "/ombriere-solaire-supermarche",
    "/obligation-ombriere-parking"
   ],
-  "statut": "à faire"
+  "statut": "publié",
+  "date": "2026-12-14"
  },
  {
   "slug": "ombriere-parking-logistique",
