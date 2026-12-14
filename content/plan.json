@@ -156,6 +156,72 @@
   "date": "2026-12-14"
  },
  {
+  "slug": "ombriere-parking-collectivite-marche-public",
+  "sujet": "Ombrières sur parking public : marché public ou mise à disposition ?",
+  "mot_cle": "ombrière parking public marché public",
+  "categorie": "Collectivité",
+  "angle": "Montages possibles pour une collectivité, mise en concurrence, préparer le besoin, rôle d'un assistant à maîtrise d'ouvrage.",
+  "liens": [
+   "/ombriere-solaire-collectivite",
+   "/financement-ombriere-solaire"
+  ],
+  "statut": "à faire",
+  "source": "GSC déc. 2026"
+ },
+ {
+  "slug": "panneaux-solaires-grande-surface-toiture-ou-ombriere",
+  "sujet": "Panneaux solaires pour grande surface : toiture ou ombrière de parking ?",
+  "mot_cle": "panneau solaire grande surface",
+  "categorie": "Guide",
+  "angle": "Recherches : panneau solaire grande surface, ombrière grande distribution, panneau solaire parking supermarché. Comparer toiture et ombrière (structure, obligations loi APER, production, image client), possibilité de combiner les deux.",
+  "liens": [
+   "/ombriere-solaire-supermarche",
+   "/blog/ombriere-parking-supermarche-loi-aper",
+   "/financement-ombriere-solaire"
+  ],
+  "statut": "à faire",
+  "source": "GSC déc. 2026"
+ },
+ {
+  "slug": "structure-ombriere-acier-bois",
+  "sujet": "Ombrière en acier ou en bois : comment choisir la structure",
+  "mot_cle": "ombrière solaire acier",
+  "categorie": "Technique",
+  "angle": "Comparer les structures (portée, durabilité, esthétique, empreinte carbone, coût relatif sans chiffres), simple ou double pente.",
+  "liens": [
+   "/obligation-ombriere-parking",
+   "/ombriere-solaire-collectivite"
+  ],
+  "statut": "à faire",
+  "source": "GSC déc. 2026"
+ },
+ {
+  "slug": "ombriere-parking-salaries-entreprise",
+  "sujet": "Parking salariés : pourquoi installer des ombrières solaires",
+  "mot_cle": "ombrage parking entreprise",
+  "categorie": "Entreprise",
+  "angle": "Confort, recharge, RSE, autoconsommation des bureaux, communication interne, conformité.",
+  "liens": [
+   "/ombriere-solaire-entreprise",
+   "/financement-ombriere-solaire"
+  ],
+  "statut": "à faire",
+  "source": "GSC déc. 2026"
+ },
+ {
+  "slug": "choisir-installateur-ombriere",
+  "sujet": "Comment choisir son installateur d'ombrières photovoltaïques",
+  "mot_cle": "fabricant ombrière parking",
+  "categorie": "Guide",
+  "angle": "Critères (références vérifiables, qualifications, assurance décennale, bureau d'études, maintenance), questions à poser, signaux d'alerte.",
+  "liens": [
+   "/devis-ombriere-solaire",
+   "/financement-ombriere-solaire"
+  ],
+  "statut": "à faire",
+  "source": "GSC déc. 2026"
+ },
+ {
   "slug": "ombriere-parking-logistique",
   "sujet": "Ombrières sur plateforme logistique : contraintes et opportunités",
   "mot_cle": "ombrière plateforme logistique",
@@ -176,18 +242,6 @@
   "liens": [
    "/ombriere-solaire-entreprise",
    "/obligation-ombriere-parking"
-  ],
-  "statut": "à faire"
- },
- {
-  "slug": "ombriere-parking-collectivite-marche-public",
-  "sujet": "Ombrières sur parking public : marché public ou mise à disposition ?",
-  "mot_cle": "ombrière parking public marché public",
-  "categorie": "Collectivité",
-  "angle": "Montages possibles pour une collectivité, mise en concurrence, préparer le besoin, rôle d'un assistant à maîtrise d'ouvrage.",
-  "liens": [
-   "/ombriere-solaire-collectivite",
-   "/financement-ombriere-solaire"
   ],
   "statut": "à faire"
  },
@@ -252,18 +306,6 @@
   "statut": "à faire"
  },
  {
-  "slug": "structure-ombriere-acier-bois",
-  "sujet": "Ombrière en acier ou en bois : comment choisir la structure",
-  "mot_cle": "structure ombrière acier bois",
-  "categorie": "Technique",
-  "angle": "Comparer les structures (portée, durabilité, esthétique, empreinte carbone, coût relatif sans chiffres), simple ou double pente.",
-  "liens": [
-   "/obligation-ombriere-parking",
-   "/ombriere-solaire-collectivite"
-  ],
-  "statut": "à faire"
- },
- {
   "slug": "etude-faisabilite-ombriere-parking",
   "sujet": "Étude de faisabilité d'une ombrière : ce qu'elle doit contenir",
   "mot_cle": "étude faisabilité ombrière",
@@ -296,30 +338,6 @@
   "liens": [
    "/ombriere-solaire-collectivite",
    "/obligation-ombriere-parking"
-  ],
-  "statut": "à faire"
- },
- {
-  "slug": "choisir-installateur-ombriere",
-  "sujet": "Comment choisir son installateur d'ombrières photovoltaïques",
-  "mot_cle": "installateur ombrière photovoltaïque",
-  "categorie": "Guide",
-  "angle": "Critères (références vérifiables, qualifications, assurance décennale, bureau d'études, maintenance), questions à poser, signaux d'alerte.",
-  "liens": [
-   "/devis-ombriere-solaire",
-   "/financement-ombriere-solaire"
-  ],
-  "statut": "à faire"
- },
- {
-  "slug": "ombriere-parking-salaries-entreprise",
-  "sujet": "Parking salariés : pourquoi installer des ombrières solaires",
-  "mot_cle": "ombrière parking salariés",
-  "categorie": "Entreprise",
-  "angle": "Confort, recharge, RSE, autoconsommation des bureaux, communication interne, conformité.",
-  "liens": [
-   "/ombriere-solaire-entreprise",
-   "/financement-ombriere-solaire"
   ],
   "statut": "à faire"
  },
